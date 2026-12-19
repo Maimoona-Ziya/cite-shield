@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+.adk/
+*.pyc
+.DS_Store
+starter/

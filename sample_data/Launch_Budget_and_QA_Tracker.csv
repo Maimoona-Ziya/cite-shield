@@ -1,0 +1,8 @@
+Category,Line Item,Owner,Status,Estimated_INR_Lakhs,Notes
+Infra,Cloud Run & Redis cluster scale-up,Priya,Approved,18.5,Region asia-south1
+Security,External pen-test & re-verification,Karan,In Progress,14.0,Re-test ends 22 Jan 2027
+Compliance,NPCI sandbox & cert renewal,Meera,Approved,6.5,Cleared
+LoadTest,Peak TPS synthetic load harness,Rohan,Approved,8.0,Measured p99 = 385 ms at 4k TPS
+Support,Merchant migration playbooks,Sneha,Approved,4.5,Ready
+QA_Blocker,SEC-412 Webhook signature bypass (P0),Karan,OPEN,0,Fix merged to staging only
+QA_Blocker,PAY-889 Duplicate debit on timeout (P1),Rohan,OPEN,0,Repro 1 in 2400 retries

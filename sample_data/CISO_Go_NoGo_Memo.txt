@@ -1,0 +1,6 @@
+Internal Memo — From: CISO Office (18 Dec 2026)
+Subject: UPI AutoPay v3 Launch Gate
+
+Security cannot approve a 15 January 2027 GA launch while SEC-412 (P0 webhook signature bypass) remains open in the production branch and external pen-test re-verification is scheduled to finish on 22 January 2027.
+
+Performance & Budget Note: Finance capped this launch at ₹42.0 Lakhs. Engineering also updated the recommended GA date to 29 January 2027 unless SEC-412 and PAY-889 are closed and p99 latency drops below 250 ms.
